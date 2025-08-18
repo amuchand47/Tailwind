@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Margin and Padding</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body>
+
+    <!-- This is template header  -->
+
+    <!-- <ul class="bg-black text-white m-0 flex [&>*]:flex">
+      <li><a class="p-3 hover:bg-zinc-600" href="#">Home</a></li>
+      <li><a class="p-3 hover:bg-zinc-600" href="#">About</a></li>
+      <li><a class="p-3 hover:bg-zinc-600" href="#">Contact</a></li>
+      <li><a class="p-3 hover:bg-zinc-600" href="#">News</a></li>
+    </ul> -->
+
+
+    <!-- Margin and padding from top does not with span class because its inline class, to make it possible just make it block element -->
+
+         <span class="bg-red-700 pl-5 pt-10 ml-5 mt-10 block "> Padding in span class </span>
+
+    <!-- Use p-<number> utilities like p-4 and p-8 to control the padding on all sides of an element: -->
+      
+        <div class="bg-red-500 p-2 ">Padding from all sides</div>
+
+    <!-- Use m-<number> utilities like m-4 and m-8 to control the margin on all sides of an element:     -->
+
+        <div class="bg-red-500 p-6 m-10">Margin from all sides</div>
+
+    <!-- Margin and padding from left and right , top and bottom -->
+        
+        <div class="bg-green-700 py-8 mx-8 w-56 h-56">Padding from top & bottom side </div>    
+
+    <!-- Margin and padding from right side -->
+
+        <div class="bg-red-500 text-right mr-20 pr-12"> padding from right</div>
+
+    <!-- 1px padding from top  -->
+
+        <div class="bg-black m-[5px]"> Padding in pixels </div>
+
+  </body>
+</html>
